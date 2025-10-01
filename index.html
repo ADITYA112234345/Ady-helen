@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Wedding of Ady & Helen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'base-white': '#f8f8f8',
+              'gold': '#D4AF37',
+              'rose-gold': '#B76E79',
+              'pastel-green': '#A8D8B9',
+              'dark-green': '#3E5641',
+            },
+            fontFamily: {
+              'sans': ['Poppins', 'sans-serif'],
+              'display': ['Dancing Script', 'cursive'],
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              glow: {
+                '0%, 100%': { textShadow: '0 0 5px rgba(255, 255, 255, 0.7), 0 0 10px rgba(212, 175, 55, 0.7)' },
+                '50%': { textShadow: '0 0 10px rgba(255, 255, 255, 1), 0 0 20px rgba(212, 175, 55, 1)' },
+              },
+              bloom: {
+                '0%': { transform: 'scale(0)', opacity: '0' },
+                '70%': { transform: 'scale(1.1)', opacity: '1' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              },
+              spin3d: {
+                '0%': { transform: 'rotateY(0deg)' },
+                '100%': { transform: 'rotateY(360deg)' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-15px)' },
+              },
+              pulseAttention: {
+                '0%, 100%': { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(62, 86, 65, 0.7)' },
+                '70%': { transform: 'scale(1.1)', boxShadow: '0 0 10px 15px rgba(62, 86, 65, 0)' },
+              },
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 1s ease-out forwards',
+              'glow': 'glow 3s infinite ease-in-out',
+              'bloom': 'bloom 1.5s ease-out forwards',
+              'spin-3d': 'spin3d 10s linear infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'pulse-attention': 'pulseAttention 2s ease-out',
+            },
+            backgroundImage: {
+              'flower-garden': "url('https://picsum.photos/seed/weddingbg/1920/1080')",
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f8f8f8;
+        color: #3E5641;
+      }
+      .perspective-container {
+        perspective: 1000px;
+      }
+      .preserve-3d {
+        transform-style: preserve-3d;
+      }
+      .rotate-y-15 {
+        transform: rotateY(15deg);
+      }
+       .rotate-y-minus-15 {
+        transform: rotateY(-15deg);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
